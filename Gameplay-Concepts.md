@@ -23,11 +23,11 @@ Ground-level floor:
 * There could be a ground-level floor that give the tower a bottom.
 * The tower could keep on extending downwards forever on the interior.
 
-##Gravity
-###Realistic (planar ground)
+## Gravity
+###  Realistic (planar ground)
 The gravitational force is directed perpendicular to the ground-plane and has a magnitude of constant/cosh(y)^2, where y is the distance from the ground measured in absolute units.
 
 Note that at an elevation of one absolute unit, the gravity would be at 40% strength.
 
-###Simple (planar ground)
+### Simple (planar ground)
 The gravitational force is directed perpendicular to the ground-plane and has a constant magnitude.
