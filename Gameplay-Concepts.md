@@ -45,6 +45,8 @@ A hole in the ground that carved out by a random-walk-simulating algorithm like 
 ## Blocks
 ### Dirt
 ### Wood
+Generates on [Trees](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#yendorian-trees).
+Can be used to make basic tools and can be crafted into building material when combined with any type of adhesive.
 ### Cave stone
 ### Temple Stone
 ### Vines
