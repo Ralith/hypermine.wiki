@@ -45,8 +45,11 @@ A hole in the ground that carved out by a random-walk-simulating algorithm like 
 ## Blocks
 ### Dirt
 ### Wood
-Generates on [Trees](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#yendorian-trees).
+Generates in [Trees](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#yendorian-trees).
 Can be used to make basic tools and can be crafted into building material when combined with any type of adhesive.
+### Yendorian Bark
+Generates on the exterior of extremely large trees.
+Compared to regular wood, is much more climbable, much easier to harvest without tools, and makes worse tools (if at all).
 ### Cave stone
 ### Temple Stone
 Very tough material. Completely unclimbable. Not unbreakable mid-game, but enough of a hassle that it heavily incentivizes players to find ways around.
