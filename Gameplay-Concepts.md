@@ -36,6 +36,9 @@ Ground-level floor:
 * There could be a ground-level floor that give the tower a bottom.
 * The tower could keep on extending downwards forever on the interior.
 
+### Brown Cave
+A hole in the ground that carved out by a random-walk-simulating algorithm like that used in Hyperrouge's Brown Island.
+
 ## Gravity
 ###  Realistic (planar ground)
 The gravitational force is directed perpendicular to the ground-plane and has a magnitude of constant/cosh(y)^2, where y is the distance from the ground measured in absolute units.
