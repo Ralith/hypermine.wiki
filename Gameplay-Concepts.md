@@ -42,6 +42,11 @@ Ground-level floor:
 ### Brown Cave
 A hole in the ground that carved out by a random-walk-simulating algorithm like that used in Hyperrouge's Brown Island.
 
+## Control schemes
+### Climbing-friendly
+### Minecraft-style
+
+
 ## Blocks
 ### Dirt
 ### Wood
