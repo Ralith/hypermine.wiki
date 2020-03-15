@@ -1,4 +1,14 @@
 ## Large-scale features
+
+### The Ground
+A volume with a planar surface, and perpendicular to a voxel axis.
+
+Has a small amount noise-based elevation differences.
+
+Generally made out of weak material, at least near the surface.
+
+There is an ongoing discussion on whether there should be multiple of these. 
+
 ### Yendorian Trees
 Consists of a stalk growing upwards, and at a regular interval, branches form from some of the four grid-aligned directions perpendicular to the stalk.
 Each branch acts like a stalk in that regard too, making it's own branches.
