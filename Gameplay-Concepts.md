@@ -5,7 +5,11 @@ A volume with a planar surface, and perpendicular to a voxel axis.
 
 Has a small amount noise-based elevation differences.
 
+Many features are directly accessed from this.
+
 Generally made out of weak material, at least near the surface.
+
+Generation algorithms for this are already functional.
 
 There is an ongoing discussion on whether there should be multiple of these. 
 
