@@ -31,9 +31,9 @@ Needs a better name.
 Square horoprism extending fair distance into the sky. Around 64-block diameter at base.
 Has empty volume, all interesting gameplay takes place on the walls.
 
-The load-bearing part of the wall is one block thick, but made out of an extremely tough material. This material not unbreakable mid-game, but enough of a hassle that it heavily incentivizes players to find ways around.
+The load-bearing part of the wall is one block thick, and made of temple stone.
 
-The walls have randomly generated protrusions and other goodies made out of a weaker material that allow for upward navigation. Both the inside and outside of the wall have these, and the tough part of the wall occasionally has holes in it that allow the player to cross between the inside and the outside.
+The walls have randomly generated protrusions and other goodies made out of concrete for upward navigation. Both the inside and outside of the wall have these, and the temple stone part of the wall occasionally has holes in it that allow the player to cross between the inside and the outside.
 
 Ground-level floor:
 * There could be a ground-level floor that give the tower a bottom.
@@ -49,6 +49,10 @@ Generates on [Trees](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#
 Can be used to make basic tools and can be crafted into building material when combined with any type of adhesive.
 ### Cave stone
 ### Temple Stone
+Very tough material. Completely unclimbable. Not unbreakable mid-game, but enough of a hassle that it heavily incentivizes players to find ways around.
+Used in the foundations of large-scale civilization-made structures
+### Concrete
+Similar material properties to Cave Stone, but is found in artificially made structures.
 ### Vines
 
 ## Gravity
