@@ -9,9 +9,8 @@ Many features are directly accessed from this.
 
 Generally made out of weak material, at least near the surface.
 
-Generation algorithms for this are already functional.
-
 There is an ongoing discussion on whether there should be multiple of these. 
+
 
 ### Yendorian Trees
 Consists of a stalk growing upwards, and at a regular interval, branches form from some of the four grid-aligned directions perpendicular to the stalk.
