@@ -10,6 +10,8 @@ Many features are directly accessed from this.
 Generally made out of weak material, at least near the surface.
 
 There is an ongoing discussion on whether there should be multiple of these. 
+
+Images:
 ![planar ground](https://cdn.discordapp.com/attachments/658520864630767616/676165110472900629/unknown.png)
 ![Multiple-ground approach](https://cdn.discordapp.com/attachments/658520864630767616/676205169343463445/long-distance.png)
 
