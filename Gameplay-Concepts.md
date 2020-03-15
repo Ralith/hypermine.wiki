@@ -10,7 +10,8 @@ Many features are directly accessed from this.
 Generally made out of weak material, at least near the surface.
 
 There is an ongoing discussion on whether there should be multiple of these. 
-
+![planar ground](https://cdn.discordapp.com/attachments/658520864630767616/676165110472900629/unknown.png)
+![Multiple-ground approach](https://cdn.discordapp.com/attachments/658520864630767616/676205169343463445/long-distance.png)
 
 ### Yendorian Trees
 Consists of a stalk growing upwards, and at a regular interval, branches form from some of the four grid-aligned directions perpendicular to the stalk.
