@@ -44,6 +44,18 @@ A hole in the ground that carved out by a random-walk-simulating algorithm like 
 
 ## Control schemes
 ### Climbing-friendly
+For PC, each hand is tied to a mouse button, and clicking will trigger a "use" for that hand. The result of using a hand depends on what is equipped in it.
+If the hand is open, then it will reach out and attempt to grab whatever is on the crosshair. If there is a tool equipped, it will be swung at the target. 
+While holding the mouse button, the character will attempt to keep the tool/hand at the location of it's target. If the hand has a good grip, or the tool sticks in the material, then it will grant a mobility bonus to the player based on the strength of the bond. 
+Unclicking brings the hand/tool back.
+
+To climb a ladder, one would follow this sequence of actions:
+1. Grab a rung with one hand.
+2. Look up and push the forward button to move upwards.
+3. Grab another higher rung with other hand.
+4. Disengage former hand.
+5. Repeat steps 2-4
+
 ### Minecraft-style
 
 
