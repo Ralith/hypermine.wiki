@@ -31,9 +31,9 @@ Needs a better name.
 Square horoprism extending fair distance into the sky. Around 64-block diameter at base.
 Has empty volume, all interesting gameplay takes place on the walls.
 
-The load-bearing part of the wall is one block thick, and made of temple stone.
+The load-bearing part of the wall is one block thick, and made of [temple stone](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#temple-stone).
 
-The walls have randomly generated protrusions and other goodies made out of concrete for upward navigation. Both the inside and outside of the wall have these, and the temple stone part of the wall occasionally has holes in it that allow the player to cross between the inside and the outside.
+The walls have randomly generated protrusions and other goodies made out of [concrete](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#concrete) for upward navigation. Both the inside and outside of the wall have these, and the temple stone part of the wall occasionally has holes in it that allow the player to cross between the inside and the outside.
 
 Ground-level floor:
 * There could be a ground-level floor that give the tower a bottom.
