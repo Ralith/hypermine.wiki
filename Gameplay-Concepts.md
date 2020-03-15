@@ -8,3 +8,17 @@ Stalk generation probability:
 * Each junction could always generate a set number of stalks, like three.
 
 The trees don't have to be fully infinite, finite would probably be more interesting.
+
+### Ivory tower Knock Off
+Needs a better name.
+
+Square horoprism extending fair distance into the sky. Around 64-block diameter at base.
+Has empty volume, all interesting gameplay takes place on the walls.
+
+The load-bearing part of the wall is one block thick, but made out of an extremely tough material. This material not unbreakable mid-game, but enough of a hassle that it heavily incentivizes players to find ways around.
+
+The walls have randomly generated protrusions and other goodies made out of a weaker material that allow for upward navigation. Both the inside and outside of the wall have these, and the tough part of the wall occasionally has holes in it that allow the player to cross between the inside and the outside.
+
+Ground-level floor:
+* There could be a ground-level floor that give the tower a bottom.
+* The tower could keep on extending downwards forever on the interior.
