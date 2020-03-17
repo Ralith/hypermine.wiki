@@ -43,7 +43,7 @@ The inside of a square horoprisim would look like this:
 ![](https://camo.githubusercontent.com/9176cc08ae046a14c5ed639e1d5db23293cb0450/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3635383532303836343633303736373631362f3637313833353231363830393033333735382f756e6b6e6f776e2e706e67)
 
 ### Brown Cave
-A hole in the ground that carved out by a random-walk-simulating algorithm like that used in Hyperrouge's Brown Island.
+A hole in the ground that carved out by a random-walk-simulating algorithm like that used in Hyperrogue's Brown Island.
 
 ## Control schemes
 ### Climbing-friendly
