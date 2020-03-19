@@ -15,6 +15,14 @@
 ![](https://cdn.discordapp.com/attachments/658520864630767616/683336061245718531/unknown.png)
 ![](https://cdn.discordapp.com/attachments/658520864630767616/683341693210198063/unknown.png)
 
+### world gen 2
+![](https://media.discordapp.net/attachments/335502453371961344/689957826617147473/unknown.png)
+![](https://cdn.discordapp.com/attachments/658520864630767616/689977963525177385/unknown.png)
+![](https://cdn.discordapp.com/attachments/658520864630767616/689981890014216269/unknown.png)
+![](https://media.discordapp.net/attachments/509400064037486612/690042605115146302/unknown.png)
+![](https://cdn.discordapp.com/attachments/658520864630767616/690056886753820741/unknown.png)
+![](https://images-ext-1.discordapp.net/external/YRn4AW3Dn4Ns0WM1H7rrixvL4V_GG7p9W9c9J9beJmo/https/media.discordapp.net/attachments/335502453371961344/690008245154349103/unknown.png?width=846&height=667)
+
 ## Concept art
 
 ### Yendorian tree
