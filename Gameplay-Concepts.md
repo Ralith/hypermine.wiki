@@ -64,6 +64,11 @@ To climb a ladder, one would follow this sequence of actions:
 
 ## Blocks
 ### Dirt
+### Sandstone
+High friction, very breakable, incredibly easy to climb with tools, reasonably easy to climb with bare hands.
+### Sand
+Already one of the materials rendered.
+Could be physics based, like Minecraft, or it could be more like kinetic sand and have some measure of adhesion.
 ### Wood
 Generates in [Trees](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#yendorian-trees).
 Can be used to make basic tools and can be crafted into building material when combined with any type of adhesive.
