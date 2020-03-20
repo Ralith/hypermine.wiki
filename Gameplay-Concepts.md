@@ -91,3 +91,21 @@ Note that at an elevation of one absolute unit, the gravity would be at 40% stre
 
 ### Simple (planar ground)
 The gravitational force is directed perpendicular to the ground-plane and has a constant magnitude.
+
+## Light sources
+
+Light emanating from an object becomes exponentially dimmer as the distance from the object grows linearly, making sun-like illumination difficult.
+
+### Ideal points/disks
+
+A sun that is infinitely far away from the player. Unlike in Euclidean space, a disk would grow or shrink in size as the player moved towards or away from it. Not physically realistic, and not a good solution.
+
+### Equidistant canopy
+
+A uniformly luminous equidistant surface above a hyperbolic plane would, in theory, give the impression of a patch of light that stays above the player's head. (Or would it? Regions of the canopy further away would be exponentially dimmer, but the area they would take up in the field of view would be exponentially smaller. A constant solid angle in the field of view would contain exponentially more canopy area as the canopy moved further away, exactly cancelling out the exponential dimming of a given area of canopy. Euclidean space is the same, except with quadratic dimming instead of exponential. See [this discussion of illuminance and luminance](https://www.handprint.com/HP/WCL/color18a.html#geometry).)  
+
+If the canopy directed the majority of its light perpendicularly from its surface, it would probably work.
+
+### Many point sources
+
+Working around the exponential dimming by scattering light sources everywhere. Moving light sources could simulate a sunrise and sunset.
