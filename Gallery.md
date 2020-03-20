@@ -23,6 +23,10 @@
 ![](https://cdn.discordapp.com/attachments/658520864630767616/690056886753820741/unknown.png)
 ![](https://images-ext-1.discordapp.net/external/YRn4AW3Dn4Ns0WM1H7rrixvL4V_GG7p9W9c9J9beJmo/https/media.discordapp.net/attachments/335502453371961344/690008245154349103/unknown.png?width=846&height=667)
 
+### A hole in the ground
+![](https://media.discordapp.net/attachments/658520864630767616/690394626611347486/unknown.png)
+![](https://media.discordapp.net/attachments/658520864630767616/690398718918131713/unknown.png)
+
 ## Concept art
 
 ### Yendorian tree
