@@ -50,9 +50,7 @@ If the set of generators is represented as an alphabet of characters, then the o
 
 Choosing the correct simplification rules is a difficult task. There is an algorithm called the [Knuth-Bendix algorithm](http://haskellformaths.blogspot.com/2010/05/string-rewriting-and-knuth-bendix.html) that can sometimes turn a complete list of equivalence rules into a set of simplification rules.
 
-
 ### Group elements as matrices
-
 
 # Procedural generation
 
@@ -61,3 +59,7 @@ Choosing the correct simplification rules is a difficult task. There is an algor
 ## Finite state machines
 
 Used for generating large-scale structures by restricting the state a node may be in based on the states of its neighbouring nodes.
+
+A state machine for generating half-spaces of solid ground in empty sky:
+
+![](https://cdn.discordapp.com/attachments/655980043780227072/673665604351426610/unknown.png)
