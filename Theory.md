@@ -14,6 +14,28 @@ This diagram depicts a single dodecahedral cell. A dodecahedron can be carved up
 
 ### Sizes of cells, sides, edges, and angles
 
+**Dodecahedron**
+* Dihedral angle is Pi/2 radians, as there are four dodecahedra around an edge.
+* Angle at vertex of a face is Pi/2 radians, as vertex figure is an octahedron.
+* Solid angle subtended at vertex is Pi/2 steradians, as there are eight dodecahedra around a vertex.
+* (Edge length in absolute units)
+* (Face area in multiples of ideal triangle's area)
+* (Volume in multiples of ideal tetrahedron's volume)
+* (Distance from face midpoint to dodecahedron centre in absolute units)
+* (Distance from edge midpoint to dodecahedron centre in absolute units)
+* (Distance from vertex to dodecahedron centre in absolute units)
+
+**Cube**
+* Dihedral angle is 2Pi/5 radians, as there are five cubes around an edge.
+* Angle at vertex of a face is 2*arcsin(1/sqrt(phi^2 + 1)) radians ([source](https://www.kjmaclean.com/Geometry/Icosahedron.html)), as vertex figure is an icosahedron.
+* Solid angle subtended at vertex is Pi/5 steradians, as there are twenty cubes around a vertex.
+* (Edge length in absolute units)
+* (Face area in multiples of ideal triangle's area)
+* (Volume in multiples of ideal tetrahedron's volume)
+* (Distance from face midpoint to cube centre in absolute units)
+* (Distance from edge midpoint to cube centre in absolute units)
+* (Distance from vertex to cube centre in absolute units)
+
 ## Graph structure used for the honeycomb
 
 A spanning tree graph derived from a [Cayley graph](https://en.wikipedia.org/wiki/Cayley_graph) is used. Cayley graphs represent the structure of groups. Nodes in the Cayley graph are elements of the group, and given a set of generators for the group, a link exists between two nodes if one graph node can be reached from the other by applying a single one of the generators. In the context of Hypermine, the nodes of the graph correspond to the dodecahedral cells in the order-4 honeycomb, and pairs of nodes corresponding to dodecahedra sharing a face are linked. The group in question is the symmetry group of the order-4 honeycomb, and the generators correspond to reflections in a dodecahedron's side and rotations around the dodecahedron's centre. Two group elements that differ by only a rotation correspond to the same node. Two group elements that differ by a single reflection correspond to linked nodes.
