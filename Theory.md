@@ -15,26 +15,38 @@ This diagram depicts a single dodecahedral cell. A dodecahedron can be carved up
 ### Sizes of cells, sides, edges, and angles
 
 **Dodecahedron**
-* Dihedral angle is Pi/2 radians or 90 degrees, as there are four dodecahedra around an edge.
-* Angle at vertex of a face is Pi/2 radians or 90 degrees, as vertex figure is an octahedron.
-* Solid angle subtended at vertex is Pi/2 steradians or 1/8 of a sphere's area, as there are eight dodecahedra around a vertex.
-* (Edge length in absolute units)
-* (Face area in multiples of ideal triangle's area)
-* (Volume in multiples of ideal tetrahedron's volume)
-* (Distance from face midpoint to dodecahedron centre in absolute units)
-* (Distance from edge midpoint to dodecahedron centre in absolute units)
-* (Distance from vertex to dodecahedron centre in absolute units)
+* Angles
+  * Dihedral angle is Pi/2 radians or 90 degrees, as there are four dodecahedra around an edge.
+  * Angle at vertex of a face is Pi/2 radians or 90 degrees, as vertex figure is an octahedron.
+  * Solid angle subtended at vertex is Pi/2 steradians or 1/8 of a sphere's area, as there are eight dodecahedra around a vertex.
+* Measures
+  * (Edge length in absolute units)
+  * (Face area in multiples of ideal triangle's area)
+  * (Volume in multiples of ideal tetrahedron's volume)
+  * (Distance from face midpoint to dodecahedron centre in absolute units)
+  * (Distance from edge midpoint to dodecahedron centre in absolute units)
+  * (Distance from vertex to dodecahedron centre in absolute units)
+* Counts
+  * 12 face-neighbours
+  * 30 edge-neighbours (1 for each edge)
+  * 20 vertex-neighbours (1 for each vertex)
 
 **Cube**
-* Dihedral angle is 2Pi/5 radians or 72 degrees, as there are five cubes around an edge.
-* Angle at vertex of a face is 2*arcsin(1/sqrt(phi^2 + 1)) radians or about 63.435 degrees ([source](https://www.kjmaclean.com/Geometry/Icosahedron.html)), as vertex figure is an icosahedron.
-* Solid angle subtended at vertex is Pi/5 steradians or 1/20 of a sphere's area, as there are twenty cubes around a vertex.
-* (Edge length in absolute units)
-* (Face area in multiples of ideal triangle's area)
-* (Volume in multiples of ideal tetrahedron's volume)
-* (Distance from face midpoint to cube centre in absolute units)
-* (Distance from edge midpoint to cube centre in absolute units)
-* (Distance from vertex to cube centre in absolute units)
+* Angles
+  * Dihedral angle is 2Pi/5 radians or 72 degrees, as there are five cubes around an edge.
+  * Angle at vertex of a face is 2*arcsin(1/sqrt(phi^2 + 1)) radians or about 63.435 degrees ([source](https://www.kjmaclean.com/Geometry/Icosahedron.html)), as vertex figure is an icosahedron.
+  * Solid angle subtended at vertex is Pi/5 steradians or 1/20 of a sphere's area, as there are twenty cubes around a vertex.
+* Measures
+  * (Edge length in absolute units)
+  * (Face area in multiples of ideal triangle's area)
+  * (Volume in multiples of ideal tetrahedron's volume)
+  * (Distance from face midpoint to cube centre in absolute units)
+  * (Distance from edge midpoint to cube centre in absolute units)
+  * (Distance from vertex to cube centre in absolute units)
+* Counts
+  * 6 face-neighbours
+  * 24 edge-neighbours (2 for each edge)
+  * 80 vertex-neighbours (10 for each vertex)
 
 ## Graph structure used for the honeycomb
 
