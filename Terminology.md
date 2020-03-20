@@ -10,6 +10,8 @@
 
 **Chunk**: A cell of the [order-5 cubic honeycomb](https://en.wikipedia.org/wiki/Order-5_cubic_honeycomb) that is dual to the order-4 dodecahedral honeycomb. The vertices of a chunk are distinct nodes. A chunk is composed of 4096 voxels in a 16x16x16 grid.
 
+**Incident**: A feature that shares a vertex with a given feature, or a vertex of a given feature. A chunk's incidents are the eight nodes that make up its vertices. A dodecahedral cell's incidents are the centres of chunks.
+
 **Planar**: Of ground, means that the ground surface is a hyperbolic plane.
 
 **Level**: Of ground, means that the ground surface is perpendicular to the direction of gravity for a particular implementation of gravity. A ground surface that is equidistant to a hyperbolic plane is level if gravity emanates from the plane, but is not planar.
