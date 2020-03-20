@@ -26,6 +26,8 @@
 ### A hole in the ground
 ![](https://media.discordapp.net/attachments/658520864630767616/690394626611347486/unknown.png)
 ![](https://media.discordapp.net/attachments/658520864630767616/690398718918131713/unknown.png)
+hole is gone:
+![](https://cdn.discordapp.com/attachments/658520864630767616/690691331864920114/unknown.png)
 
 ## Concept art
 
