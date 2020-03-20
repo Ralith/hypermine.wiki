@@ -12,10 +12,30 @@ The dual of this honeycomb is the [order-5 cubic honeycomb](https://en.wikipedia
 
 This diagram depicts a single dodecahedral cell. A dodecahedron can be carved up into twenty subcubes corresponding to each of its vertices (four are outlined in the picture). Consider the eight dodecahedra around a single dodecahedron vertex and perform the carving for each. The eight subcubes around that dodecahedron vertex make up a chunk. Each cube vertex is a different node. There is always one unique cube vertex that represents the node closest to the origin node.
 
+### Sizes of cells, sides, edges, and angles
+
+## Graph structure used for the honeycomb
+
+A spanning tree graph derived from a [Cayley graph](https://en.wikipedia.org/wiki/Cayley_graph) is used. Cayley graphs represent the structure of groups. Nodes in the Cayley graph are elements of the group, and given a set of generators for the group, a link exists between two nodes if one graph node can be reached from the other by applying a single one of the generators. In the context of Hypermine, the nodes of the graph correspond to the dodecahedral cells in the order-4 honeycomb, and pairs of nodes corresponding to dodecahedra sharing a face are linked. The group in question is the symmetry group of the order-4 honeycomb, and the generators correspond to reflections in a dodecahedron's side and rotations around the dodecahedron's centre. Two group elements that differ by only a rotation correspond to the same node. Two group elements that differ by a single reflection correspond to linked nodes.
+
+The graph used by Hypermine differs from what is described because links are removed to ensure there is only one path between any pair of nodes. In the Cayley graph describing the symmetry group, there are many paths that correspond to the same node relative to some origin node, and the problem is to exhaustively list the paths and choose a single one. Done correctly, this creates a spanning tree.
+
+(Why is this desirable? Easy to query neighbours of a node, easy to apply procedural generation, etc. Expand on this.)
+
 ### Representation of nodes as strings
+
+If the set of generators is represented as an alphabet of characters, then the origin node may be represented as an empty string of characters and nodes reachable from the origin via a sequence of group operations may be represented by sequences of characters---strings. The cost of storing a node's information is then linear in the distance of the node to the origin node. By applying simplification rules to strings, a set of strings corresponding to the same node relative to the origin can be mapped to the same string. This ensures that there are never two paths to the same node from the origin node, yielding a spanning tree of the Cayley graph. 
+
+Choosing the correct simplification rules is a difficult task. There is an algorithm called the [Knuth-Bendix algorithm](http://haskellformaths.blogspot.com/2010/05/string-rewriting-and-knuth-bendix.html) that can sometimes turn a complete list of equivalence rules into a set of simplification rules.
+
+
+### Group elements as matrices
+
 
 # Procedural generation
 
+## Noise functions
+
 ## Finite state machines
 
-
+Used for generating large-scale structures by restricting the state a node may be in based on the states of its neighbouring nodes.
