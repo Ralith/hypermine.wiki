@@ -36,4 +36,4 @@
 
 **Margins**: Buffers around a chunk's voxels to make surface extraction work right across chunk borders.
 
-**Device coordinates**: Coordinates of objects in the hyperbolic space after conversion to Euclidean space. These are computed according to the Klein model of hyperbolic geometry. The camera is at the centre of a Klein ball.
+**Device coordinates**: Coordinates of objects in the hyperbolic space after conversion to Euclidean space. Normalized device coordinates are computed according to the Klein model of hyperbolic geometry. The camera is at the centre of a Klein ball.
