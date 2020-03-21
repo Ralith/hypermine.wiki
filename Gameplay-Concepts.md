@@ -93,7 +93,7 @@ Note that at an elevation of one absolute unit, the gravity would be at 40% stre
 The gravitational force is directed perpendicular to the ground-plane and has a constant magnitude.
 
 ## Light sources
-Ideas for making sun-like illumination in 3D hyperbolic space.theory
+Ideas for making sun-like illumination in 3D hyperbolic space.
 For information on why they would behave as they do in hyperbolic space see the [theory](https://github.com/Ralith/hypermine/wiki/Theory#light) section of the wiki.
 
 ### Ideal points/disks
