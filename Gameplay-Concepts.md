@@ -93,12 +93,11 @@ Note that at an elevation of one absolute unit, the gravity would be at 40% stre
 The gravitational force is directed perpendicular to the ground-plane and has a constant magnitude.
 
 ## Light sources
-
-Light emanating from an object becomes exponentially dimmer as the distance from the object grows linearly, making sun-like illumination difficult.
+Ideas for making sun-like illumination in 3D hyperbolic space.
 
 ### Ideal points/disks
 
-A sun that is infinitely far away from the player. Unlike in Euclidean space, a disk would grow or shrink in size as the player moved towards or away from it. Not physically realistic, and not a good solution.
+A sun that is infinitely far away from the player. Light emanating from an object becomes exponentially dimmer as the distance from the object grows linearly, making sun-like illumination difficult. Unlike in Euclidean space, a disk would grow or shrink in size as the player moved towards or away from it. Not physically realistic, and not a good solution.
 
 ### Equidistant canopy
 
