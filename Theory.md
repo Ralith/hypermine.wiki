@@ -64,6 +64,11 @@ Choosing the correct simplification rules is a difficult task. There is an algor
 
 ### Group elements as matrices
 
+# Light
+Regardless of the geometry, physics tell us that the illuminace an object provides at a distance _d_ is the luminosity of the object divided the area of the surface formed by all points distance _d_ from the object.
+
+In other words, how good a lamp is would be at lighting you up is how bright the lamp is, times how big the lamp looks.
+
 # Procedural generation
 
 ## Noise functions
