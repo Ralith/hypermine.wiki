@@ -104,8 +104,6 @@ A sun that is infinitely far away from the player. Either as a point source, or 
 
 A uniformly luminous equidistant surface above [the ground](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#the-ground).
 
-If the canopy directed the majority of its light perpendicularly from its surface, it would probably work.
-
 ### Many point sources
 
 Working around the exponential dimming by scattering light sources everywhere. Moving light sources could simulate a sunrise and sunset.
