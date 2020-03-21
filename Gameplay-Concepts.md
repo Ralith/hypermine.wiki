@@ -98,7 +98,13 @@ For information on why they would behave as they do in hyperbolic space see the 
 
 ## Ideal points/disks
 
-A sun that is infinitely far away from the player. Either as a point source, or a very small disk
+A sun that is infinitely far away from the player. Either as a point source, or a very small disk.
+
+A fundamental issue with this method is that just one sun will cover a very small amount of ground.
+### Lean into it
+Make the sun extremely bright, and create a sunny wasteland directly under it.
+### Lots of suns 
+Suns are regularly placed around the sky, like Hyperrogue's Vineyard.
 
 ## Equidistant canopy
 
