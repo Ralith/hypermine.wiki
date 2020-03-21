@@ -75,7 +75,8 @@ Light emanating from an object becomes exponentially dimmer as the distance from
 
 ### Equidistant canopy
 
-A uniformly luminous equidistant surface above a hyperbolic plane would, in theory, give the impression of a patch of light that stays above the player's head. (Or would it? Regions of the canopy further away would be exponentially dimmer, but the area they would take up in the field of view would be exponentially smaller. A constant solid angle in the field of view would contain exponentially more canopy area as the canopy moved further away, exactly cancelling out the exponential dimming of a given area of canopy. Euclidean space is the same, except with quadratic dimming instead of exponential. See [this discussion of illuminance and luminance](https://www.handprint.com/HP/WCL/color18a.html#geometry).)  
+A uniformly luminous equidistant surface above a hyperbolic plane could, in theory, give the impression of a patch of light that stays above the player's head. (Or would it? Regions of the canopy further away would be exponentially dimmer, but the area they would take up in the field of view would be exponentially smaller. A constant solid angle in the field of view would contain exponentially more canopy area as the canopy moved further away, exactly cancelling out the exponential dimming of a given area of canopy. Euclidean space is the same, except with quadratic dimming instead of exponential. See [this discussion of illuminance and luminance](https://www.handprint.com/HP/WCL/color18a.html#geometry).)  
+If the canopy only shone light within a few degrees of the normal, a distinct sun-like impression would be formed. However, the "sun" would still appear to grow exponentially as the player's elevation increased like the ideal disc method.
 
 # Procedural generation
 
