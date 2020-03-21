@@ -71,7 +71,7 @@ Regardless of the geometry, physics tell us that the illuminace an object provid
 In other words, how good a lamp is would be at lighting you up is how bright the lamp is, times how big the lamp looks.
 
 ### Ideal points/disks
-Light emanating from an object becomes exponentially dimmer as the distance from the object grows linearly, making sun-like illumination difficult. Unlike in Euclidean space, a disk would grow or shrink in size as the player moved towards or away from it. Not physically realistic, and not a good solution.
+Light emanating from an object becomes exponentially dimmer as the distance from the object grows linearly, making sun-like illumination difficult. Unlike in Euclidean space, a disk would appear grow or shrink in size as the player moved towards or away from it. Additionally, traveling across the ground will cause the ideal point/disc to dip down into the horizion.
 
 ### Equidistant canopy
 
