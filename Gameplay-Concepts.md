@@ -1,6 +1,6 @@
-## Large-scale features
+# Large-scale features
 
-### The Ground
+## The Ground
 A volume with a planar surface, and perpendicular to a voxel axis.
 
 Has a small amount noise-based elevation differences.
@@ -15,7 +15,7 @@ Images:
 ![planar ground](https://cdn.discordapp.com/attachments/658520864630767616/676165110472900629/unknown.png)
 ![Multiple-ground approach](https://cdn.discordapp.com/attachments/658520864630767616/676205169343463445/long-distance.png)
 
-### Yendorian Trees
+## Yendorian Trees
 Consists of a stalk growing upwards, and at a regular interval, branches form from some of the four grid-aligned directions perpendicular to the stalk.
 Each branch acts like a stalk in that regard too, making it's own branches.
 
@@ -25,7 +25,7 @@ Stalk generation probability:
 
 The trees don't have to be fully infinite, finite would probably be more interesting.
 
-### Ivory tower Knock Off
+## Ivory tower Knock Off
 Needs a better name.
 
 Square horoprism extending fair distance into the sky. Around 64-block diameter at base.
@@ -42,11 +42,11 @@ Ground-level floor:
 The inside of a square horoprisim would look like this:
 ![](https://camo.githubusercontent.com/9176cc08ae046a14c5ed639e1d5db23293cb0450/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3635383532303836343633303736373631362f3637313833353231363830393033333735382f756e6b6e6f776e2e706e67)
 
-### Brown Cave
+## Brown Cave
 A hole in the ground that carved out by a random-walk-simulating algorithm like that used in Hyperrogue's Brown Island.
 
-## Control schemes
-### Climbing-friendly
+# Control schemes
+## Climbing-friendly
 For PC, each hand is tied to a mouse button, and clicking will trigger a "use" for that hand. The result of using a hand depends on what is equipped in it.
 If the hand is open, then it will reach out and attempt to grab whatever is on the crosshair. If there is a tool equipped, it will be swung at the target. 
 While holding the mouse button, the character will attempt to keep the tool/hand at the location of it's target. If the hand has a good grip, or the tool sticks in the material, then it will grant a mobility bonus to the player based on the strength of the bond. 
@@ -59,51 +59,51 @@ To climb a ladder, one would follow this sequence of actions:
 4. Disengage former hand.
 5. Repeat steps 2-4
 
-### Minecraft-style
+## Minecraft-style
 
 
-## Blocks
-### Dirt
-### Sandstone
+# Blocks
+## Dirt
+## Sandstone
 High friction, very breakable, incredibly easy to climb with tools, reasonably easy to climb with bare hands.
-### Sand
+## Sand
 Already one of the materials rendered.
 Could be physics based, like Minecraft, or it could be more like kinetic sand and have some measure of adhesion.
-### Wood
+## Wood
 Generates in [Trees](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#yendorian-trees).
 Can be used to make basic tools and can be crafted into building material when combined with any type of adhesive.
-### Yendorian Bark
+## Yendorian Bark
 Generates on the exterior of extremely large trees.
 Compared to regular wood, is much more climbable, much easier to harvest without tools, and makes worse tools (if at all).
-### Cave stone
-### Temple Stone
+## Cave stone
+## Temple Stone
 Very tough material. Completely unclimbable. Not unbreakable mid-game, but enough of a hassle that it heavily incentivizes players to find ways around.
 Used in the foundations of large-scale civilization-made structures
-### Concrete
+## Concrete
 Similar material properties to Cave Stone, but is found in artificially made structures.
 ### Vines
 
-## Gravity
-###  Realistic (planar ground)
+# Gravity
+##  Realistic (planar ground)
 The gravitational force is directed perpendicular to the ground-plane and has a magnitude of constant/cosh(y)^2, where y is the distance from the ground measured in absolute units.
 
 Note that at an elevation of one absolute unit, the gravity would be at 40% strength.
 
-### Simple (planar ground)
+## Simple (planar ground)
 The gravitational force is directed perpendicular to the ground-plane and has a constant magnitude.
 
-## Light sources
+# Light sources
 Ideas for making sun-like illumination in 3D hyperbolic space.
 For information on why they would behave as they do in hyperbolic space see the [theory](https://github.com/Ralith/hypermine/wiki/Theory#light) section of the wiki.
 
-### Ideal points/disks
+## Ideal points/disks
 
 A sun that is infinitely far away from the player. Either as a point source, or a very small disk
 
-### Equidistant canopy
+## Equidistant canopy
 
 A uniformly luminous equidistant surface above [the ground](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#the-ground).
 
-### Many point sources
+## Many point sources
 
 Working around the exponential dimming by scattering light sources everywhere. Moving light sources could simulate a sunrise and sunset.
