@@ -10,3 +10,5 @@ Feel free to contribute to this wiki! If there are any disputes, discuss them on
 [Gallery](https://github.com/Ralith/hypermine/wiki/Gallery) is a repository for miscellaneous pictures, with concept art and dev screenshots.
 
 [Gameplay Concepts](https://github.com/Ralith/hypermine/wiki/Gallery) has ideas that may or may not be implemented at a later time. If you have any ideas for the direction of the game, post them here.
+
+[Theory](https://github.com/Ralith/hypermine/wiki/Theory) Describes the quirks and challenges of designing a game in 3D hyperbolic geometry.
