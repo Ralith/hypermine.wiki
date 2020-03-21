@@ -45,6 +45,13 @@ The inside of a square horoprisim would look like this:
 ## Brown Cave
 A hole in the ground that carved out by a random-walk-simulating algorithm like that used in Hyperrogue's Brown Island.
 
+## Sunny Wasteland
+The area directly under an intensely bright [ideal-point sun](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#ideal-pointsdisks).
+The farther you go into it, the more hot and bright it gets, and the less life that is seen.
+Underground is a little safer, but staying there too long can cause you to overheat.
+
+If the ground in this area was shaped like a horoball crater(all points tangent to the sun), then there could be a large area with the same sunlight intensity.
+
 # Control schemes
 ## Climbing-friendly
 For PC, each hand is tied to a mouse button, and clicking will trigger a "use" for that hand. The result of using a hand depends on what is equipped in it.
