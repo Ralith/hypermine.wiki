@@ -93,15 +93,16 @@ Note that at an elevation of one absolute unit, the gravity would be at 40% stre
 The gravitational force is directed perpendicular to the ground-plane and has a constant magnitude.
 
 ## Light sources
-Ideas for making sun-like illumination in 3D hyperbolic space.
+Ideas for making sun-like illumination in 3D hyperbolic space.theory
+For information on why they would behave as they do in hyperbolic space see the [theory](https://github.com/Ralith/hypermine/wiki/Theory#light) section of the wiki.
 
 ### Ideal points/disks
 
-A sun that is infinitely far away from the player. Light emanating from an object becomes exponentially dimmer as the distance from the object grows linearly, making sun-like illumination difficult. Unlike in Euclidean space, a disk would grow or shrink in size as the player moved towards or away from it. Not physically realistic, and not a good solution.
+A sun that is infinitely far away from the player. Either as a point source, or a very small disk
 
 ### Equidistant canopy
 
-A uniformly luminous equidistant surface above a hyperbolic plane would, in theory, give the impression of a patch of light that stays above the player's head. (Or would it? Regions of the canopy further away would be exponentially dimmer, but the area they would take up in the field of view would be exponentially smaller. A constant solid angle in the field of view would contain exponentially more canopy area as the canopy moved further away, exactly cancelling out the exponential dimming of a given area of canopy. Euclidean space is the same, except with quadratic dimming instead of exponential. See [this discussion of illuminance and luminance](https://www.handprint.com/HP/WCL/color18a.html#geometry).)  
+A uniformly luminous equidistant surface above [the ground](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#the-ground).
 
 If the canopy directed the majority of its light perpendicularly from its surface, it would probably work.
 
