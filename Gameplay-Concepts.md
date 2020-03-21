@@ -50,7 +50,7 @@ The area directly under an intensely bright [ideal-point sun](https://github.com
 The farther you go into it, the more hot and bright it gets, and the less life that is seen.
 Underground is a little safer, but staying there too long can cause you to overheat.
 
-If the ground in this area was shaped like a horoball crater(all points tangent to the sun), then there could be a large area with the same sunlight intensity.
+If the ground in this area was shaped like a horoball crater(all points tangent to the sun), then there could be a large area with the same sunlight intensity. [A small horoball](https://github.com/Ralith/hypermine/wiki/Gallery#a-hole-in-the-ground)
 
 # Control schemes
 ## Climbing-friendly
@@ -109,7 +109,7 @@ A sun that is infinitely far away from the player. Either as a point source, or 
 
 A fundamental issue with this method is that just one sun will cover a very small amount of ground.
 ### Lean into it
-Make the sun extremely bright, and create a sunny wasteland directly under it.
+Make the sun extremely bright, and create a [sunny wasteland](https://github.com/Ralith/hypermine/wiki/Gameplay-Concepts#sunny-wasteland) directly under it.
 ### Lots of suns 
 Suns are regularly placed around the sky, like Hyperrogue's Vineyard.
 
