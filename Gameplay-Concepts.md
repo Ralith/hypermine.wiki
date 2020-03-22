@@ -77,16 +77,16 @@ Determines how quickly the above environmental factors will fluctuate.
 
 Dependency hierarchy:
 chaos
-├── loaminess
-├── fertility
-    └── civilization
-├── Bumpiness
-    └──local elevation
-    │   ├── humidity
-├── Closeness to water
-    ├── water flow gradient
-    ├── humidity
-    └── civilization
+- loaminess
+- fertility
+   * civilization
+- Bumpiness
+   * local elevation
+      **humidity
+- Closeness to water
+    * water flow gradient
+    * humidity
+    * civilization
 
 # Control schemes
 ## Climbing-friendly
