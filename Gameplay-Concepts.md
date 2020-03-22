@@ -75,6 +75,20 @@ Higher civilization increases the chance of finding common manufactured structur
 ### Chaos
 Determines how quickly the above environmental factors will fluctuate.
 
+Dependency hierarchy:
+`chaos
+├── loaminess
+├── fertility
+    └── civilization
+├── Bumpiness
+    └──local elevation
+    │   ├── humidity
+├── Closeness to water
+    ├── water flow gradient
+    └── humidity
+    └── civilization
+`
+
 # Control schemes
 ## Climbing-friendly
 For PC, each hand is tied to a mouse button, and clicking will trigger a "use" for that hand. The result of using a hand depends on what is equipped in it.
