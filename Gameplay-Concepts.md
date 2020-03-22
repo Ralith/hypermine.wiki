@@ -52,6 +52,29 @@ Underground is a little safer, but staying there too long can cause you to overh
 
 If the ground in this area was shaped like a horoball crater(all points tangent to the sun), then there could be a large area with the same sunlight intensity. [A small horoball](https://github.com/Ralith/hypermine/wiki/Gallery#a-hole-in-the-ground)
 
+## Overland
+Main land in the game. Where the player starts. Most significant resemblance to earth.
+Has fluctuating environmental factors that determine generation. 
+Factors:
+### Bumpiness
+The frequency of the perlin noise. More Bumpiness means the hills are less flat.
+### Local elevation
+How high the ground should be at this point.
+### Humidity
+Changes the types of plant life and fauna appearing here.
+### Water flow gradient
+If a river exists, it will connect from the highest water flow gradient to the lowest.
+### fertility
+A measure of how good the nutrients in the ground are for plant life. Changes the types of plant life and fauna appearing here.
+### closeness to water body
+Increases the chance of seeing rivers. If this is negative, then water is generated instead of land.
+### loaminess
+Determines what kind of topsoil soil exists here. High loaminess generates clay, the lowest loaminess generates gravel.
+### civilization
+Higher civilization increases the chance of finding common manufactured structures.
+### Chaos
+Determines how quickly the above environmental factors will fluctuate.
+
 # Control schemes
 ## Climbing-friendly
 For PC, each hand is tied to a mouse button, and clicking will trigger a "use" for that hand. The result of using a hand depends on what is equipped in it.
