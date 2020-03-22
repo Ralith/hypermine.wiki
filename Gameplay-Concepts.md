@@ -52,10 +52,13 @@ Underground is a little safer, but staying there too long can cause you to overh
 
 If the ground in this area was shaped like a horoball crater(all points tangent to the sun), then there could be a large area with the same sunlight intensity. [A small horoball](https://github.com/Ralith/hypermine/wiki/Gallery#a-hole-in-the-ground)
 
-## Overland
-Main land in the game. Where the player starts. Most significant resemblance to earth.
-Has fluctuating environmental factors that determine generation. 
-Factors:
+# World gen
+
+There is a main land in the game where the player starts, resembling different parts of earth. There are fluctuating environmental factors that determine generation. 
+
+Locally each factor is independent, but the parent factors will affect the first or second derivatives.
+
+##  Factors
 ### Bumpiness
 The frequency of the perlin noise. More Bumpiness means the hills are less flat.
 ### Local elevation
@@ -75,7 +78,7 @@ Higher civilization increases the chance of finding common manufactured structur
 ### Chaos
 Determines how quickly the above environmental factors will fluctuate.
 
-Dependency hierarchy:
+## Dependency hierarcy:
 * chaos
    * loaminess
    * fertility
