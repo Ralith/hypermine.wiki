@@ -29,6 +29,10 @@
 hole is gone:
 ![](https://cdn.discordapp.com/attachments/658520864630767616/690691331864920114/unknown.png)
 
+### dodecahedral hole
+![](https://cdn.discordapp.com/attachments/658520864630767616/691083353490980919/unknown.png)
+![](https://cdn.discordapp.com/attachments/658520864630767616/691083529815326760/unknown.png) 
+
 ## Concept art
 
 ### Yendorian tree
