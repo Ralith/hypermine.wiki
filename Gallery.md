@@ -32,6 +32,8 @@ hole is gone:
 ### dodecahedral hole
 ![](https://cdn.discordapp.com/attachments/658520864630767616/691083353490980919/unknown.png)
 ![](https://cdn.discordapp.com/attachments/658520864630767616/691083529815326760/unknown.png) 
+![](https://cdn.discordapp.com/attachments/658520864630767616/691133836549029888/unknown.png)
+![](https://cdn.discordapp.com/attachments/658520864630767616/691134172445802576/unknown.png)
 
 ## Concept art
 
