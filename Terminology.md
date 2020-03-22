@@ -30,6 +30,11 @@
 
 **Incident**: A feature that shares a vertex with a given feature, or a vertex of a given feature. A chunk's incidents are the eight nodes that make up its vertices. A dodecahedral cell's incidents are the centres of chunks.
 
+**Length**: Of a node, refers to the number of links between it and the origin node. Nodes are said to be longer or shorter than other nodes.
+
+**Descender**: Of a node's dodecahedron, refers to the shortest side of the dodecahedron.
+
+
 # Rendering
 
 **Surface extraction**: Turning voxels into collections of faces and vertices to allow them to be rendered on conventional GPUs.
