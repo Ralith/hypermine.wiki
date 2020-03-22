@@ -76,17 +76,16 @@ Higher civilization increases the chance of finding common manufactured structur
 Determines how quickly the above environmental factors will fluctuate.
 
 Dependency hierarchy:
-chaos
-- loaminess
-- fertility
-   * civilization
-- Bumpiness
-   * local elevation
-      **humidity
-- Closeness to water
-    * water flow gradient
-    * humidity
-    * civilization
+* chaos
+   * loaminess
+   * fertility
+      * civilization
+   * Bumpiness
+      * local elevation -> humidity
+   * Closeness to water
+       * water flow gradient
+       * humidity
+       * civilization
 
 # Control schemes
 ## Climbing-friendly
