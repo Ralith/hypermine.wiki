@@ -35,6 +35,10 @@ hole is gone:
 ![](https://cdn.discordapp.com/attachments/658520864630767616/691133836549029888/unknown.png)
 ![](https://cdn.discordapp.com/attachments/658520864630767616/691134172445802576/unknown.png)
 
+## horoshpere
+![](https://cdn.discordapp.com/attachments/658520864630767616/691694349779730471/unknown.png)
+![](https://cdn.discordapp.com/attachments/658520864630767616/691692919823794239/unknown.png)
+
 ## Concept art
 
 ### Yendorian tree
