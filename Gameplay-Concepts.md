@@ -54,12 +54,12 @@ If the ground in this area was shaped like a horoball crater(all points tangent 
 
 # Temporal variation
 In some places, certain aspects of gameplay will periodically vary over time.
--could be based on a single cycle.
--Could have multiple cycles each determining different things, with different periods.
+*could be based on a single cycle.
+*Could have multiple cycles each determining different things, with different periods.
 
 ## Day-Night cycle
 The sky periodically gets brighter and dimmer in places exposed to an equidistant canopy.
--Could bring out dangerous creatures, encouraging the player to build shelter
+*Could bring out dangerous creatures, encouraging the player to build shelter
 
 ## 17-Minute cicadas
 Every seventeen minutes, a swarm of enemies hatches, and wrecks havoc on the environment for a minute, then lays eggs that will hatch in another 17 minutes. These creatures are constrained to reproduce only in certain environmental conditions.
