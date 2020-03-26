@@ -104,8 +104,9 @@ To climb a ladder, one would follow this sequence of actions:
 4. Disengage former hand.
 5. Repeat steps 2-4
 
-## Minecraft-style
+## Conventional first-person
 
+Climbing by clicking and holding on a climbable surface while empty-handed, then using movement inputs as usual.
 
 # Blocks
 ## Dirt
