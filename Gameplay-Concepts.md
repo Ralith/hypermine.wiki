@@ -52,6 +52,22 @@ Underground is a little safer, but staying there too long can cause you to overh
 
 If the ground in this area was shaped like a horoball crater(all points tangent to the sun), then there could be a large area with the same sunlight intensity. [A small horoball](https://github.com/Ralith/hypermine/wiki/Gallery#a-hole-in-the-ground)
 
+# Temporal variation
+In some places, certain aspects of gameplay will periodically vary over time.
+-could be based on a single cycle.
+-Could have multiple cycles each determining different things, with different periods.
+
+## Day-Night cycle
+The sky periodically gets brighter and dimmer in places exposed to an equidistant canopy.
+-Could bring out dangerous creatures, encouraging the player to build shelter
+
+## 17-Minute cicadas
+Every seventeen minutes, a swarm of enemies hatches, and wrecks havoc on the environment for a minute, then lays eggs that will hatch in another 17 minutes. These creatures are constrained to reproduce only in certain environmental conditions.
+
+## Periodic rains
+A shameless rip-off of the core concept of [Rain World](http://rainworldgame.com/)
+
+
 # World gen
 
 There is a main land in the game where the player starts, resembling different parts of earth. There are fluctuating environmental factors that determine generation. 
