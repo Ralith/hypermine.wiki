@@ -42,6 +42,9 @@ hole is gone:
 ## worldgen 4
 ![](https://images-ext-2.discordapp.net/external/KFtZn1b0HRtniRDPZmx4lfJx23iglMA9V5Q5vQGazNE/https/media.discordapp.net/attachments/658520864630767616/692718251670765668/unknown.png)
 
+## Flat rivers
+![](https://cdn.discordapp.com/attachments/658520864630767616/693542196707852348/unknown.png)
+
 ## Concept art
 
 ### Yendorian tree
