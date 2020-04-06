@@ -28,6 +28,7 @@ now you have everything you need to build hypermine (except the source code!)
 
 download hypermine's source from github
 open command prompt and run:
+ 
  `git clone https://github.com/Ralith/hypermine.git`
 
 to build:
