@@ -37,6 +37,7 @@ to build:
 
 
 if you want to build Cedric's dev branches you will have to add his repo (run the following command only once)
+
 `git remote add ced https://github.com/cedric-h/hypermine`
 
 then do:
