@@ -1,7 +1,7 @@
 instructions to build hypermine from source under windows 10
 
 before you can build hypermine, you need to install a bunch of dependencies
- so the first build might take upwards of an hour including set up time.
+ so the first build might take upwards of an hour including this set up time.
 
 most of the following software have installers that prompt you at some stage
 if you would like to set up your PATH. in every case indicate yes.
@@ -23,6 +23,10 @@ download and install the following
 
 4 Ninja https://github.com/ninja-build/ninja/releases
 4.1 make a folder C:/Ninja and unzip the ninja executable there
+4.2 you need to manually add this folder to your PATH
+do this by right clickling on My Computer and navigating the dialogue
+"Properties" > "Advanced" > "Environment Variables" > "Path"
+and adding a new line with C:/Ninja
 
 now you have everything you need to build hypermine (except the source code!)
 
