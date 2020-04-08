@@ -175,3 +175,11 @@ A uniformly luminous equidistant surface above [the ground](https://github.com/R
 ## Many point sources
 
 Working around the exponential dimming by scattering light sources everywhere. Moving light sources could simulate a sunrise and sunset.
+
+## Emissive fog
+
+Justifies ambient light. Needs higher quality ambient occlusion to look significantly better than naive ambient light, which is difficult and expensive to implement, but maybe tractible: voxel cone tracing gives great results for more complex scenes in cutting edge games, and we can skip the voxelization step. Could vary intensity between nodes, though variable fog is expensive. Harder to justify why you can see very far through a fog that's bright enough to illuminate its surroundings; maybe everything's fluorescent?
+
+## Vertical light
+
+Light follows lines perpendicular to the ground plane. Analogous to Minecraft's sunlight, but has significant differences due to hyperbolic geometry: the irradiance on a surface drops off exponentially wrt. distance away from the ground plane, in either direction. Provides diverse lighting conditions, but is tricky to justify. Plays well with volumetric lighting. Unclear if shadowmapping can apply.
