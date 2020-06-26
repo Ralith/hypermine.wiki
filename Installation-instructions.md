@@ -11,7 +11,7 @@ command line. In such a case indicate yes.
 download and install the following
 
 * download the git installer from https://git-scm.com/download/win and follow the installation and follow its prompts.
-** Also download git-lfs, which is intended for managing large non-text files in a repository. Git and git-lfs are two separate installs and they are both necessary.
+  * Also download git-lfs, which is intended for managing large non-text files in a repository. Git and git-lfs are two separate installs and they are both necessary.
 
 * python (3.5+) from https://www.python.org/downloads/
 
@@ -20,13 +20,13 @@ download and install the following
 * get rustup https://www.rust-lang.org/tools/install and follow all prompts
 
 * build tools for visual studio 2019 https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019
-** the installation wizard offers a bunch of components but we only the C/C++ tools
+  * the installation wizard offers a bunch of components but we only the C/C++ tools
 
 * Ninja https://github.com/ninja-build/ninja/releases
 
-** make a folder C:/Ninja and unzip the ninja executable there
+  * make a folder C:/Ninja and unzip the ninja executable there
 
-** you need to manually add this folder to your PATH environment variable. 
+  * you need to manually add this folder to your PATH environment variable. 
 do this by right clickling on My Computer and navigating the dialogue
 "Properties" > "Advanced" > "Environment Variables" > "Path"
 and adding a new line with C:/Ninja
