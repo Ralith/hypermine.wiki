@@ -2,7 +2,7 @@ Welcome to the Hypermine wiki! This project is about making a Minecraft-like gam
 
 Hypermine is programmed in Rust. You can compile and run Hypermine if you install Rust [following these instructions](https://doc.rust-lang.org/book/ch01-01-installation.html). The Beta toolchain is recommended for Hypermine. After installing Rust, clone the repository (requires [git-lfs](https://git-lfs.github.com/)) navigate to its directory, and run the command `cargo run --bin client --release`. After about 20--30 minutes, the executable will build and automatically start. 
 
-More detailed instructions are available [here](https://github.com/Ralith/hypermine/wiki/Installation-instructions).
+More detailed instructions for Windows 10 users are available [here](https://github.com/Ralith/hypermine/wiki/Installation-instructions).
 
 Check out the #hypermine-dev channel on the [official HyperRogue Discord Server](https://discord.gg/BDHwnue)!
 
