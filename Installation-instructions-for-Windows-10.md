@@ -28,27 +28,19 @@ command line. In such a case indicate yes.
   * Unlike the other programs, you need to manually add this folder to your PATH environment variable. 
 do this by right clicking on My Computer and navigating the dialogue
 "Properties" > "Advanced" > "Environment Variables" > "Path"
-and adding a new line with C:/Ninja or wherever you put the executable. You can also access the environment variables by typing "Path" in the start menu search and clicking on the "Edit the system environment variables" control panel setting.
+and adding a new line with C:/Ninja or wherever you put the executable. You can also access the environment variables by typing "Path" in the Start Menu search and clicking on the "Edit the system environment variables" control panel setting.
 
-Don't worry if you don't see everything in the list of paths that you installed as part of these instructions that feels like it should be there. To verify that all of the installed programs can be accessed, open a new command prompt (or PowerShell window) and type
-"python --version"
-
-"cmake --version"
-
-"ninja --version"
-
-"git --version"
+Don't worry if you don't see everything in the list of paths that you installed as part of these instructions that feels like it should be there. To verify that all of the installed programs can be accessed, open a new command prompt (or PowerShell window) and run the commands `python --version`, `cmake --version`, `ninja --version`, and `git --version`.
 
 Each of these commands should print some text displaying the program's name and version.
 
 * Finally, install Rust. Get rustup https://www.rust-lang.org/tools/install and follow all prompts. The default options will do.
 
-In a command prompt, type "rustc --version" without the quotes and hit the enter key. After doing so, output like the following is expected.
+In a command prompt, run the command `rustc --version`. After doing so, output like the following is expected.
 
 ```
 PS C:\Users\user> rustc --version
 rustc 1.46.0 (04488afe3 2020-08-24)
-PS C:\Users\user>
 ```
 
 This means that the Rust compiler is present and the PATH environment variable for Cargo, the package manager for Rust, is configured correctly. Now you have everything you need to build Hypermine (except the source code!).
@@ -93,9 +85,9 @@ If you type a command in the command prompt and it says `'[Name of command]' is 
 
 ### About the PATH environment variable
 
-An environment variable is a configuration setting whose value is set by the operating system rather than in the scope of a single program. The PATH environment variable is a record of which folders that tools such as the command prompt should look for programs in. It consists of a bunch of paths to various folders, separated by semicolons. Generally when modifying the PATH, you want to append new paths after the existing set of paths. You can type `set path` in the command prompt to see what the current value of the variable is.
+An environment variable is a configuration setting whose value is set by the operating system rather than in the scope of a single program. The PATH environment variable is a record of which folders that tools such as the command prompt should look for programs in. It consists of a bunch of paths to various folders, separated by semicolons. Generally when modifying the PATH, you want to append new paths after the existing set of paths. You can type `$PATH` in the command prompt and hit the enter key to see what the current value of the variable is, or you can view it inside the "Edit the system environment variables" control panel setting.
 
-### Build failing at shaderc
+### Build failing at shaderc-sys
 
 If after running `cargo run --bin client --release` you see error messages similar to the following:
 
