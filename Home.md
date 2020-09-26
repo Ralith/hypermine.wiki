@@ -1,6 +1,11 @@
 Welcome to the Hypermine wiki! This project is about making a Minecraft-like game that is playable in a hyperbolic geometry. Hyperbolic geometry has many fascinating consequences that impact navigation in the space, the generation of large structures, and the dispersal of energy. 
 
-Hypermine is programmed in Rust. You can compile and run Hypermine if you install Rust [following these instructions](https://doc.rust-lang.org/book/ch01-01-installation.html). The Beta toolchain is recommended for Hypermine. After installing Rust, clone the repository (requires [git-lfs](https://git-lfs.github.com/)) navigate to its directory, and run the command `cargo run --bin client --release`. After about 20--30 minutes, the executable will build and automatically start. 
+Hypermine is programmed in Rust. You can compile and run Hypermine if you install Rust [following these instructions](https://doc.rust-lang.org/book/ch01-01-installation.html). After installing Rust, 
+* Clone this repository 
+* Navigate to the repository's directory
+* Run `git lfs pull` (which requires a separate installation of [git-lfs](https://git-lfs.github.com/) on Linux, and is bundled as an optional addon with the install of Git on Windows)
+* run the command `cargo run --bin client --release`. 
+After about 20--30 minutes, the executable will build and automatically start. 
 
 More detailed instructions for Windows 10 users are available [here](https://github.com/Ralith/hypermine/wiki/Installation-instructions).
 
