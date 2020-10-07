@@ -131,9 +131,19 @@ thread 'main' panicked at 'called `Result::unwrap()` on an `Err` value: LoadingE
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 thread 'tokio-runtime-worker' panicked at 'cannot access stdout during shutdown', src\libstd\io\stdio.rs:586:51
 error: process didn't exit successfully: `target\release\client.exe` (exit code: 101)
-
 ```
 
+Or like this:
+
+```
+PS C:\Users\((user))\Downloads\hypermine> .\client.exe
+[2mOct 06 10:16:53.889[0m [32m INFO[0m C:\Users\((user))\AppData\Roaming\hypermine\config\client.toml not found, using defaults
+[2mOct 06 10:16:53.931[0m [32m INFO[0m [1mserver[0m: listening address=[::1]:54958
+[2mOct 06 10:16:54.188[0m [32m INFO[0m vulkan debugging unavailable
+thread 'main' panicked at 'called `Result::unwrap()` on an `Err` value: VkError(ERROR_INCOMPATIBLE_DRIVER)', client\src\graphics\core.rs:85:72
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+thread '
+```
 
 This occurs because drivers for the graphics card that support Vulkan are not installed.
 
@@ -141,7 +151,7 @@ It might be possible to get hypermine to work by updating your graphics card dri
 
 Go to the start menu and open "Device manager". Click on "Display adapters", double-click the name of the graphics card that shows up to view its properties, and go to the "Driver" tab. Try updating the driver using Windows' own tool for the job.
 
-If that doesn't work, or if it reports that it is already up to date even when it isn't, then go to https://downloadcenter.intel.com/ and look for the most up-to-date driver for your graphics card. Install it following the instructions on https://software.intel.com/content/www/us/en/develop/articles/how-to-install-vulkan-apis-for-ue4.html up to step 11.
+If that doesn't work, or if it reports that it is already up to date even when it isn't, then go to the website for the manufacturer of your graphics card and look for the most up-to-date driver for your graphics card. As an example, the website for an Intel card would be https://downloadcenter.intel.com/ and the driver can be updated by following the instructions on https://software.intel.com/content/www/us/en/develop/articles/how-to-install-vulkan-apis-for-ue4.html up to step 11.
 
 
 
