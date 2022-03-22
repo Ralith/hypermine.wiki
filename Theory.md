@@ -66,6 +66,20 @@ If the set of generators is represented as an alphabet of characters, then the o
 
 Choosing the correct simplification rules is a difficult task. There is an algorithm called the [Knuth-Bendix algorithm](http://haskellformaths.blogspot.com/2010/05/string-rewriting-and-knuth-bendix.html) that can sometimes turn a complete list of equivalence rules into a set of simplification rules.
 
+One possible (currently not implemented) set of simplification rules that could apply to such strings in Hypermine, with dodecahedral nodes, is as follows:
+* Each generator (or dodecahedron face) has a priority relative to other generators. Which generator has priority over other generators does not matter.
+* All simplified strings with a given prefix define a region of Hyperbolic space bounded by up to 6 grid-aligned planes. These regions are designed to fill the rest of the space without overlap. Crossing any of these planes is not allowed when extending a simplified node string.
+* Adding a generator to the end of a simplified node string adds further restrictions to the region.
+    * The plane corresponding to the generator is added as a boundary to prevent backtracking.
+    * The plane corresponding to higher-priority faces adjacent to the generator is also added as a boundary, as crossing that boundary would otherwise result in an overlap with a higher-priority node string of the same length.
+* To create a simplified node string from scratch, start with an empty string and build up a simplified string by appending a generator one at a time in a special way to keep the string simple.
+* To append a generator `x` to a string `S`, use the following procedure:
+    1. Look at the longest substring at the end of `S` such that all characters are equal to or face-adjacent to `x`. Call this `S1`. If the last generator in `S` is not adjacent to `x`, `S1` is empty.
+    2. If `x` is in `S1`, it will cancel out with the `x` you are trying to append, and both should be removed.
+    3. Otherwise, insert `x` right before the earliest lower-priority generator in `S1`. If all generators in `S1` have higher priority, including if `S1` is empty, add `x` to the end of `S`.
+* It is potentially possible to modify this algorithm to create more symmetric node trees by adding all faces, edges, and vertices of a dodecahedron as generators and giving faces higher priority than edges, and edges higher priority than vertices.
+* This algorithm only works with tilings that have vertices meeting at right angles, which is the case for Hypermine but would likely need to be heavily modified to work with other tilings.
+
 ### Group elements as matrices
 
 # Light
