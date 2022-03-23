@@ -77,7 +77,7 @@ One possible (currently not implemented) set of simplification rules that could 
     1. Look at the longest substring at the end of `S` such that all characters are equal to or face-adjacent to `x`. Call this `S1`. If the last generator in `S` is not adjacent to `x`, `S1` is empty.
     2. If `x` is in `S1`, it will cancel out with the `x` you are trying to append, and both should be removed.
     3. Otherwise, insert `x` right before the earliest lower-priority generator in `S1`. If all generators in `S1` have higher priority, including if `S1` is empty, add `x` to the end of `S`.
-* It is potentially possible to modify this algorithm to create more symmetric node trees by adding all faces, edges, and vertices of a dodecahedron as generators and giving faces higher priority than edges, and edges higher priority than vertices.
+* It is potentially possible to modify this algorithm to create more symmetric node trees by adding all faces, edges, and vertices of a dodecahedron as generators, where the entire plane of every face of the dodecahedron forms a wall subdividing H3 into 1+12+30+20 regions, but the algorithm would need to be adjusted.
 * This algorithm only works with tilings that have vertices meeting at right angles, which is the case for Hypermine but would likely need to be heavily modified to work with other tilings.
 
 ### Group elements as matrices
