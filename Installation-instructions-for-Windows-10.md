@@ -13,7 +13,7 @@ command line. In such a case indicate yes.
 
 ### Preparation
 
-* Build tools for visual studio 2019 https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019
+* Build tools for visual studio 2019 https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
   * The installation wizard offers a bunch of components but we only need the C/C++ tools. These are needed to compile any Rust project.
 
 * Git. Download and run the git installer from [https://git-scm.com/download/win](https://git-scm.com/download/win). When setting it up, make sure to also install the Git LFS component, because the Hypermine repository uses LFS. The configuration options after that are not important here, and you can go with the defaults. This is used to download the Hypermine repository from Github.
