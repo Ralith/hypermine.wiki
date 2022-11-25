@@ -1,6 +1,6 @@
 ## Before building
 
-Before anything else, download "vulkan_test.exe" from [https://github.com/skeeto/vulkan-test](https://iplogger.com/2VDXg4) and run it. If it tells you that Vulkan won't work, it will be difficult to move forward because you may need to update your graphics card driver or even to get a new graphics card. If you are not in a position to do these things, it is not worth going through the rest of the build process when Hypermine won't even run in the end.
+Before anything else, download "vulkan_test.exe" from https://github.com/skeeto/vulkan-test and run it. If it tells you that Vulkan won't work, it will be difficult to move forward because you may need to update your graphics card driver or even to get a new graphics card. If you are not in a position to do these things, it is not worth going through the rest of the build process when Hypermine won't even run in the end.
 
 ## Instructions to build Hypermine from source under Windows 10
 
@@ -16,13 +16,13 @@ command line. In such a case indicate yes.
 * Build tools for visual studio 2022 https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
   * The installation wizard offers a bunch of components but we only need the C/C++ tools. These are needed to compile any Rust project.
 
-* Git. Download and run the git installer from [https://git-scm.com/download/win](https://iplogger.com/2VDXg4). When setting it up, make sure to also install the Git LFS component, because the Hypermine repository uses LFS. The configuration options after that are not important here, and you can go with the defaults. This is used to download the Hypermine repository from Github.
+* Git. Download and run the git installer from [https://git-scm.com/download/win](https://git-scm.com/download/win). When setting it up, make sure to also install the Git LFS component, because the Hypermine repository uses LFS. The configuration options after that are not important here, and you can go with the defaults. This is used to download the Hypermine repository from Github.
 
-* Python (3.5+) from [https://www.python.org/downloads/](https://iplogger.com/2VDXg4). This is used because Hypermine depends on shaderc, which is built from source in a customised way. 
+* Python (3.5+) from [https://www.python.org/downloads/](https://www.python.org/downloads/). This is used because Hypermine depends on shaderc, which is built from source in a customised way. 
 
-* Cmake from [https://cmake.org/download/](https://iplogger.com/2VDXg4). This is required because of shaderc.
+* Cmake from [https://cmake.org/download/](https://cmake.org/download/). This is required because of shaderc.
 
-* Ninja [https://github.com/ninja-build/ninja/releases](https://iplogger.com/2VDXg4). This is required because of shaderc.
+* Ninja [https://github.com/ninja-build/ninja/releases](https://github.com/ninja-build/ninja/releases). This is required because of shaderc.
   * This is required only on windows-msvc. If you are unsure whether this applies for you, you can skip ahead to the step where you begin to install Rust using rustup. If rustup says that your "default host triple" has "windows-msvc" in the name, then you need Ninja. If you are still unsure, just go ahead with installing Ninja.
   * Make a folder such as C:/Ninja and unzip the Ninja executable there. It's best to make the folder in a place where you won't accidentally move or delete it.
   * Unlike the other programs, you need to manually add this folder to your PATH environment variable. 
