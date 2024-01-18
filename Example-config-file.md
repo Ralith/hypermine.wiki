@@ -27,7 +27,7 @@ The following config file contains every setting you can change. To enable confi
 # Advanced option. Changing this is not recommended unless you know what you're doing.
 #input_queue_size_ms = 50
 
-# The width of a single chunk in voxels. Defaults to 12.
+# The width of a single chunk in voxels. Defaults to 12. If you have an existing save file, changing this will have no effect.
 #chunk_size = 12
 
 # An approximate average size of each voxel in meters. Defaults to 1.
