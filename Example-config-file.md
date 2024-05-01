@@ -9,6 +9,9 @@ The following config file contains every setting you can change. To enable confi
 # Advanced option. Changing this is not recommended unless you know what you're doing.
 #data_dir = "..."
 
+# The name of your save file. Specify a full file path to put it in a non-default location. Defaults to "default.save".
+#save = "default.save"
+
 # Advanced option. Changing this is not recommended unless you know what you're doing.
 #chunk_load_parallelism = 256
 
@@ -18,8 +21,8 @@ The following config file contains every setting you can change. To enable confi
 # Options under `[local_simulation]` affect gameplay and are likely the most interesting to experiment with.
 [local_simulation]
 
-# Number of simulation steps per second. Defaults to 10.
-#rate = 10
+# Number of simulation steps per second. Defaults to 30.
+#rate = 30
 
 # How far you can see see in meters. Defaults to 90. Setting this too high will cause lag and/or errors.
 #view_distance = 90
