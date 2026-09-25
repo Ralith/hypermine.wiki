@@ -49,7 +49,7 @@ The following config file contains every setting you can change. To enable confi
 #horospheres_enabled = false
 
 # Whether there is a limited inventory or not. This option will likely be expanded in the future to toggle other gameplay-related features as well, like health. Defaults to false.
-gameplay_enabled = false
+#gameplay_enabled = false
 
 [local_simulation.character]
 # Movement speed in m/s during no-clip. Defaults to 12.
