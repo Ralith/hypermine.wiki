@@ -3,17 +3,20 @@ To change Hypermine's configuration, create a file called `client.toml`. Place t
 The following config file contains every setting you can change. To enable config options, uncomment lines by removing the `#` in front before changing them.
 
 ```toml
-# The `name` option affects some log entries and identifies you if you connect to a server. It defaults to the username on your computer.
-#name = "your computer name"
+# The `name` option affects some log entries and identifies you if you connect to a server. Defaults to "player".
+#name = "player"
 
-# Advanced option. Changing this is not recommended unless you know what you're doing.
+# Provides a way to manually specify a directory to search for assets for the game, such as the "materials" folder. Setting this is generally unnecessary.
 #data_dir = "..."
 
 # The name of your save file. Specify a full file path to put it in a non-default location. Defaults to "default.save".
 #save = "default.save"
 
-# Advanced option. Changing this is not recommended unless you know what you're doing.
+# How many chunks to generate terrain for at the same time. Reducing this can improve performance at the cost of making terrain slower to load. Changing this is generally unnecessary. Defaults to 256.
 #chunk_load_parallelism = 256
+
+# How many threads are used to load assets. Changing this is generally unnecessary. Defaults to the number of CPU cores reported by the system, up to a maximum of 16.
+#asset_load_parallelism = ...
 
 # If you set the `server` option to an IP address, Hypermine will connect to that server instead of running in single player. This guide does not cover how to configure multiplayer.
 #server = "[::1]:1234"
@@ -24,17 +27,29 @@ The following config file contains every setting you can change. To enable confi
 # Number of simulation steps per second. Defaults to 30.
 #rate = 30
 
-# How far you can see see in meters. Defaults to 90. Setting this too high will cause lag and/or errors.
-#view_distance = 90
+# Maximum distance at which nodes will be rendered in meters. Setting this too high relative to chunk_generation_distance will cause lag. Defaults to 75.
+#view_distance = 75
 
-# Advanced option. Changing this is not recommended unless you know what you're doing.
+# Maximum distance at which new chunks will be generated in meters. Setting this too high will cause lag and/or errors. Defaults to 60.
+#chunk_generation_distance = 60
+
+# Distance at which fog becomes completely opaque in meters. Defaults to 90.
+#fog_distance = 90
+
+# Advanced option related to netcode. It represents the amount of time after the first input in a given uninterrupted sequence of inputs the server must wait before beginning to consume inputs. Changing this is generally unnecessary. Defaults to 50.
 #input_queue_size_ms = 50
 
-# The width of a single chunk in voxels. Defaults to 12. If you have an existing save file, changing this will have no effect.
+# The width of a single chunk in voxels. If you decrease this, you will also need to proportionally decrease chunk_generation_distance and view_distance, as well as ensuring that block_reach is less than chunk_generation_distance, to avoid lag and/or errors. If you have an existing save file, changing this will have no effect. Defaults to 12.
 #chunk_size = 12
 
 # An approximate average size of each voxel in meters. Defaults to 1.
 #voxel_size = 1
+
+# Whether world generation should add randomly-placed horospheres into the world. Defaults to false.
+#horospheres_enabled = false
+
+# Whether there is a limited inventory or not. This option will likely be expanded in the future to toggle other gameplay-related features as well, like health. Defaults to false.
+gameplay_enabled = false
 
 [local_simulation.character]
 # Movement speed in m/s during no-clip. Defaults to 12.
